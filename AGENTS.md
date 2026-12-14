@@ -12,7 +12,7 @@
   별도 감리와 재검사 예산은 `.claude/shared/ORCHESTRATE.md` 를 따른다.
 - 완료 증거는 `bash scripts/smoke.sh` 의 마지막 줄(`SMOKE OK n/n`)이다.
 - 완료 보고는 `.claude/skills/work-completion-report/SKILL.md` 를 읽고 **시키신 것 / 문제가 뭐였나 / 어떻게 해결했나 / 이렇게 확인하세요 / 다음 작업** 순서로 쓴다.
-  해결 방안과 실제 작업, 직접 확인 방법과 성공 기준, 이미 실행한 검증, 필요한 다음 작업을 적는다.
+  해결 방안과 실제 작업, 직접 확인 방법과 성공 기준, 이미 실행한 검증, 필요한 다음 작업을 적는다. 작은 수정은 HARNESS §8 대로 3~5줄로 줄인다.
 <!-- harness:end -->
 
 ## Strategy production release policy
