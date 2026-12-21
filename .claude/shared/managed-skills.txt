@@ -1,4 +1,6 @@
+bulk-change-approval-ledger
 deploy-staleness-check
 log-driven-integration-debug
 magic-number-audit
+row-merge-reference-coverage
 work-completion-report
