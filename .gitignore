@@ -39,3 +39,6 @@ stage/
 !.claude/skills/magic-number-audit/
 !.claude/skills/deploy-staleness-check/
 !.claude/skills/log-driven-integration-debug/
+# 2026-12-21 소유자 결정: 매매·주문 기록이 없는 데이터 정리 스킬 두 개는 허용한다.
+!.claude/skills/row-merge-reference-coverage/
+!.claude/skills/bulk-change-approval-ledger/
