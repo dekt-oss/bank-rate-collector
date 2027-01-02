@@ -1,0 +1,17 @@
+{
+  "foreign_key_check_violations": 0,
+  "generated_at": "2027-01-02T12:28:27.742959+09:00",
+  "integrity_check": "ok",
+  "row_counts": {
+    "collection_runs": 2088,
+    "institutions": 7135,
+    "product_variants": 449116,
+    "products": 83785,
+    "rate_observations": 921565,
+    "raw_artifacts": 1200470,
+    "review_items": 1891185
+  },
+  "run_id": null,
+  "sqlite_bytes": 5991940096,
+  "sqlite_sha256": "63f5366e05339b21c1cdc365b39464e76f836c73852d942471f80763b213dd0e"
+}
